@@ -75,18 +75,6 @@ These instructions are set up so that you don't have to follow the links provide
 
 Whew! Everything is now set up. 
 
-# Run the local server
-
-`make serve`
-
-You will probably see a bunch of warnings that all looks pretty much the same, like:
-> /Users/troy.frever/.rbenv/versions/2.7.2/lib/ruby/gems/2.7.0/gems/jekyll-3.8.5/lib/jekyll/tags/include.rb:194: warning: Using the last argument as keyword parameters is deprecated
-
-Those are fine. The last few lines in your console should be something like:
->   Server address: http://127.0.0.1:4000
-
->  Server running... press ctrl-c to stop.
-
-Now open a browser tab and navigate to `http://127.0.0.1:4000`. You should see the AONW home page. 
-
 **You are done!**
+
+Now go to [Running the Local Server](https://github.com/agileopennorthwest/agileopennorthwest.github.io/wiki/Running-the-Local-Server) to try it out. If things aren't working come back here and try everything again :)

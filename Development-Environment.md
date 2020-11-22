@@ -21,6 +21,9 @@ These instructions are set up so that you don't have to follow the links provide
     1. Install Homebrew. [Homebrew](https://brew.sh/) is a Mac and Linux package manager that makes it easy to install programs and utilities from the command line. 
 
         `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+    1. Check the Homebrew installation.
+
+        `brew doctor`
     1. Install rbenv. [rbenv](https://github.com/rbenv/rbenv) is a simple Ruby version and environment manager. If you prefer RVM you can use it instead to install the correct version of Ruby (see below to figure out the which version is the correct one.) 
         
         `brew install rbenv`
@@ -29,7 +32,7 @@ These instructions are set up so that you don't have to follow the links provide
 
         `rbenv init`
         
-        This command may complete with a few more instructions on how to finish integrating rbenv with your shell. Follow these instructions.
+        This command may complete with a few more instructions on how to finish integrating rbenv with your shell. Follow these instructions. For example, I had to add the line `eval "$(rbenv init -)"` to the end of my `~/.zshrc` file.
     1. Check your installation
 
         `curl -fsSL https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-doctor | bash`
@@ -44,3 +47,24 @@ These instructions are set up so that you don't have to follow the links provide
 
         `ruby -v`
         > ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-darwin19]
+        `rbenv version`
+        > 2.7.2 (set by /Users/troy.frever/.rbenv/version)
+1. Install [bundler](https://bundler.io/). This is a ruby dependency manager (it handles all your gems.)
+
+    `gem install bundler`
+1. Configure the ruby gems and ruby programs used by the project.
+
+    `bundle install`
+1. Check that Jekyll installed correctly.
+
+    `which jekyll` 
+    > /Users/troy.frever/.rbenv/shims/jekyll
+    If jekyll isn't found, try restarting your shell again. This pokes rbenv into copying your newly installed ruby-based executables (things installed by the `bundle install` command above) into your path.
+1. Install [lessc](http://lesscss.org/usage/). This is a css utility used in our system.
+    1. Install Node.js (this installs the npm utility, needed for less).
+
+        `brew install node`
+    1. Install less.
+
+        `npm install less --global`
+        You should have to enter your system password at this point. If you have problems, you can try to install less using `sudo npm install less --global`.

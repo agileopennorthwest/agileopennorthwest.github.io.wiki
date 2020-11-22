@@ -28,3 +28,14 @@ These instructions are set up so that you don't have to follow the links provide
     1. Set up rbenv integration with your shell.
 
         `rbenv init`
+        
+        This command may complete with a few more instructions on how to finish integrating rbenv with your shell. Follow these instructions.
+    1. Check your installation
+
+        `curl -fsSL https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-doctor | bash`
+    1. Close and restart your shell to complete the rbenv installation and integration.
+    1. Determine the correct version of Ruby to install. You can find this near the top of the file `Gemfile` in the root directory of this repository. At the time of this writing (Nov. 2020) the Gemfile contained the line `ruby '2.7.2'`, specifying 2.7.2, the latest stable version, as the ruby version.
+    1. Install the correct version of ruby. For example, if it is 2.7.2:
+        
+        `rbenv install 2.7.2
+         rbenv global 2.7.2`

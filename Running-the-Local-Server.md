@@ -5,10 +5,7 @@ Make sure that you are in the root directory of the project (`agileopennorthwest
 
 `make serve`
 
-You will probably see a bunch of warnings that all looks pretty much the same, like:
-> /Users/troy.frever/.rbenv/versions/2.7.2/lib/ruby/gems/2.7.0/gems/jekyll-3.8.5/lib/jekyll/tags/include.rb:194: warning: Using the last argument as keyword parameters is deprecated
-
-Those are fine. The last few lines in your console should be something like:
+The last few lines in your console should be something like:
 >   Server address: http://127.0.0.1:4000
 
 >  Server running... press ctrl-c to stop.

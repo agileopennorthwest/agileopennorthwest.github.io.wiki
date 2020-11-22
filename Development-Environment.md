@@ -21,7 +21,7 @@ These instructions are set up so that you don't have to follow the links provide
     1. Install Homebrew. [Homebrew](https://brew.sh/) is a Mac and Linux package manager that makes it easy to install programs and utilities from the command line. 
 
         `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-    1. Install rbenv. [rbenv](https://github.com/rbenv/rbenv) is a simple Ruby version and environment manager. If you prefer RVM you can use it instead. 
+    1. Install rbenv. [rbenv](https://github.com/rbenv/rbenv) is a simple Ruby version and environment manager. If you prefer RVM you can use it instead to install the correct version of Ruby (see below to figure out the which version is the correct one.) 
         
         `brew install rbenv`
 

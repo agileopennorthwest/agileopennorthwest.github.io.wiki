@@ -52,6 +52,10 @@ These instructions are set up so that you don't have to follow the links provide
 1. Install [bundler](https://bundler.io/). This is a ruby dependency manager (it handles all your gems.)
 
     `gem install bundler`
+1. If you are not already at the root directory of the project, use the `cd` command to move there now. The name of the directory is `agileopennorthwest.github.io` - it should be located where you executed the `git clone` command from. For example, if you had just run `git clone`, then next you need to run:
+    
+    `cd agileopennorthwest.github.io`
+    The remaining commands in these instructions assume you are in this directory.
 1. Configure the ruby gems and ruby programs used by the project.
 
     `bundle install`
@@ -68,3 +72,21 @@ These instructions are set up so that you don't have to follow the links provide
 
         `npm install less --global`
         You should have to enter your system password at this point. If you have problems, you can try to install less using `sudo npm install less --global`.
+
+Whew! Everything is now set up. 
+
+# Run the local server
+
+`make serve`
+
+You will probably see a bunch of warnings that all looks pretty much the same, like:
+> /Users/troy.frever/.rbenv/versions/2.7.2/lib/ruby/gems/2.7.0/gems/jekyll-3.8.5/lib/jekyll/tags/include.rb:194: warning: Using the last argument as keyword parameters is deprecated
+
+Those are fine. The last few lines in your console should be something like:
+>   Server address: http://127.0.0.1:4000
+
+>  Server running... press ctrl-c to stop.
+
+Now open a browser tab and navigate to `http://127.0.0.1:4000`. You should see the AONW home page. 
+
+**You are done!**

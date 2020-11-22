@@ -43,4 +43,4 @@ These instructions are set up so that you don't have to follow the links provide
     1. Check that the correct version of ruby is being used:
 
         `ruby -v`
-
+        > ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-darwin19]

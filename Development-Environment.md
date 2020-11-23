@@ -71,7 +71,10 @@ These instructions are set up so that you don't have to follow the links provide
     1. Install less.
 
         `npm install less --global`
+        
         You should have to enter your system password at this point. If you have problems, you can try to install less using `sudo npm install less --global`.
+
+        `npm install -g less-plugin-clean-css`  This installs the css minifier for use with less.
 
 Whew! Everything is now set up. 
 

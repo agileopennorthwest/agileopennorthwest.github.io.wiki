@@ -63,6 +63,7 @@ These instructions are set up so that you don't have to follow the links provide
 
     `which jekyll` 
     > /Users/troy.frever/.rbenv/shims/jekyll
+    
     If jekyll isn't found, try restarting your shell again. This pokes rbenv into copying your newly installed ruby-based executables (things installed by the `bundle install` command above) into your path.
 1. Install [lessc](http://lesscss.org/usage/). This is a css utility used in our system.
     1. Install Node.js (this installs the npm utility, needed for less).

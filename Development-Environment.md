@@ -83,4 +83,4 @@ Whew! Everything is now set up.
 
 Now go to [Running the Local Server](https://github.com/agileopennorthwest/agileopennorthwest.github.io/wiki/Running-the-Local-Server) to try it out. If things aren't working come back here and try everything again :)
 
-See [Ongoing Development] for instructions about keeping the dependencies up to date on the site.
+See [[Ongoing Development]] for instructions about keeping the dependencies up to date on the site.

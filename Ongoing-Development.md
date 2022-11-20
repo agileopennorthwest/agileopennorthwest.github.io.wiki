@@ -1,6 +1,8 @@
 ## Keep github-pages up to date
 From time to time you should make sure you are using the latest version of Github Pages. On a local branch run 
-```bundle update github-pages```
+```
+bundle update github-pages
+```
 Then test everything and commit and push the changes if all is good. 
 
 See [Testing Github Pages Locally](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll#updating-the-github-pages-gem) for more info.
